@@ -8,7 +8,7 @@
 		"popup":""
 	},
 	"lakeshore_city_graffiti":{
-		"label":"Вуличні Малюнки",
+		"label":"Графіті",
 		"popup":""
 	},
 	"lakeshore_city_niedzwiedz":{
@@ -24,19 +24,19 @@
 		"popup":""
 	},
 	"lakeshore_city_skok":{
-		"label":"Довгий Стрибок",
+		"label":"Довгий стрибок",
 		"popup":""
 	},
 	"lakeshore_city_proba_predkosci":{
-		"label":"Скоросна Зона",
+		"label":"Скоросна зона",
 		"popup":""
 	},
 	"lakeshore_city_strefa_driftu":{
-		"label":"Зона Дрифту",
+		"label":"Зона дрифту",
 		"popup":""
 	},
 	"lakeshore_city_szybkie_okrazenie":{
-		"label":"Швидке Коло",
+		"label":"Швидке коло",
 		"popup":""
 	}
 }
